@@ -1,0 +1,1168 @@
+<html lang="ja"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExYjc0YTUyNzgwMDk5ZjEzNDY0MmNlZWM3ZGE4MjNkMTc4MDc2ZjIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwODI4OTE4NTc2MTY5NzY1ODAxMCIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2M3MjI5NjUyNTgwZDE3MzBfaW5kZXguaHRtbC02MTgifSwiZXhwIjoxNzY0OTIxMjY4LCJpYXQiOjE3NjQ5MTc2NjgsImFsZyI6IlJTMjU2In0.I-oDQr_dRZvIaQ3SoO438wF19Pkz-hRwhB56iXRd2UXp1PfEV4UE4yld0Say74aKFo0K5ISgFssTdj3u5voMlb2F7IgnzL0TVn2aiD9Dd0ooG3_0CYCLYm5QCexsGDq3pwOad6bOJZh9gBmd1Sb8ZHECDjgChlbOTvFA5sF_jib8bWGAnyPssAS8KsbArwjZxQRJ6k-2m8amuoxsFDq5yeKV7iN3F_vkkPlKPPMKC7l4vN6HV9QVPOXP1BLuq4OZJqCHTKXRrD3zuk5E8bFxM6GfhvWvB-WOWnLRsqCYSPtu7OmGLJf_dSqCrOnn63tT711tVM_J1dmQi9It-v6GCw","c_c7229652580d1730_index.html-618")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-2.5-flash-image-preview","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>秋山 潤樹 | Werewolf Style Card</title>
+    
+    <!-- SNSシェア時の設定 (OGP) -->
+    <meta property="og:title" content="秋山 潤樹 - Werewolf Style Card">
+    <meta property="og:description" content="スマホ講師 / AIプランナー / 空間デザイナー | 人狼ゲーム風デジタル名刺">
+    <meta property="og:type" content="website">
+
+    <!-- スマホ用アイコン・アプリ化設定 -->
+    <meta name="theme-color" content="#0f0f0f">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;🌕&lt;/text&gt;&lt;/svg&gt;">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* 人狼風の雰囲気を出すためのフォント（明朝体） */
+        @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+        :root {
+            --card-width: 320px;
+            --card-height: 540px;
+            --glare-opacity: 0.4;
+            --brand-red: #c62828; /* 血のような赤 */
+            --brand-gold: #cfb53b; /* 鈍い金 */
+            --bg-dark: #1a0b0b;
+        }
+
+        body {
+            font-family: 'Shippori Mincho', serif;
+            background-color: #050505;
+            background-image: radial-gradient(circle at center, #0a1020 0%, #000000 100%);
+            perspective: 1000px;
+            overflow: hidden;
+            touch-action: none;
+            overscroll-behavior: none;
+            color: #e0e0e0;
+        }
+
+        /* カードのコンテナ */
+        .card-container {
+            width: var(--card-width);
+            height: var(--card-height);
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.1s ease-out;
+            cursor: pointer;
+            border-radius: 16px;
+            box-shadow: 
+                0 30px 60px rgba(0,0,0,0.8),
+                0 0 0 1px rgba(10, 25, 47, 0.5),
+                0 0 20px rgba(10, 25, 47, 0.3);
+        }
+
+        /* 表面と裏面の共通設定 */
+        .card-face {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 16px;
+            overflow: hidden;
+            transform-style: preserve-3d;
+            will-change: transform; 
+            border: 4px solid #2a2a2a; /* 外枠 */
+        }
+
+        /* 表面（ロゴサイド） */
+        .card-front {
+            background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2;
+            position: relative;
+        }
+
+        /* 裏面（情報サイド - 人狼カード風） - 紺色に変更 */
+        .card-back {
+            background-color: #0a192f; /* 深い紺色 */
+            background-image: url('https://www.transparenttextures.com/patterns/black-linen.png'); /* テクスチャ */
+            transform: rotateY(180deg);
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            color: #e0e0e0;
+        }
+
+        /* 人狼カード風の装飾フレーム */
+        .card-frame {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            bottom: 15px;
+            border: 1px solid var(--brand-gold);
+            pointer-events: none;
+            z-index: 10;
+            opacity: 0.6;
+        }
+
+        /* ホログラム・光沢エフェクト */
+        .glare {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 16px;
+            background: radial-gradient(
+                circle at var(--pointer-x) var(--pointer-y), 
+                rgba(255, 255, 255, 0.4) 0%, 
+                rgba(255, 215, 0, 0.1) 20%, 
+                rgba(0, 0, 0, 0) 60%
+            );
+            mix-blend-mode: overlay;
+            opacity: var(--glare-opacity);
+            pointer-events: none;
+            z-index: 20;
+        }
+
+        .hologram {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 16px;
+            background: linear-gradient(
+                115deg, 
+                transparent 20%, 
+                rgba(100, 149, 237, 0.2) 30%, /* 青系の光沢に変更 */
+                rgba(207, 181, 59, 0.2) 45%, 
+                transparent 60%
+            );
+            mix-blend-mode: color-dodge;
+            opacity: 0.5;
+            background-position: var(--bg-x) var(--bg-y);
+            background-size: 200% 200%;
+            pointer-events: none;
+            z-index: 19;
+        }
+
+        /* 満月（中央配置 - 黄色に変更） */
+        .full-moon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 140px;
+            height: 140px;
+            background: radial-gradient(circle at 30% 30%, #fffee0, #ffc107);
+            border-radius: 50%;
+            box-shadow: 0 0 60px rgba(255, 193, 7, 0.6);
+            z-index: 1;
+            transform: translate(-50%, -60%) translateZ(40px); /* 少し上に配置してテキストスペースを確保 */
+            opacity: 1;
+        }
+
+        /* タイトルロゴ */
+        .title-logo {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            transform: translate(0, 80px) translateZ(50px); /* 月の下に配置 */
+            z-index: 10;
+        }
+
+        .title-logo h2 {
+            font-size: 28px;
+            color: #fff;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            text-shadow: 0 0 15px rgba(255, 193, 7, 0.6);
+            margin: 0;
+            font-family: 'Shippori Mincho', serif;
+        }
+
+        /* 裏面のコンテンツ - シンプル化 */
+        .card-content-inner {
+            padding: 50px 35px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* 中央寄せ */
+            align-items: center;
+            position: relative;
+            z-index: 5;
+            transform: translateZ(20px);
+            text-align: center;
+        }
+
+        .role-header {
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .role-header::after {
+            content: '';
+            display: block;
+            width: 30px;
+            height: 1px;
+            background: var(--brand-gold);
+            margin: 15px auto 0;
+        }
+
+        .role-label {
+            font-size: 10px;
+            color: var(--brand-gold);
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            opacity: 0.8;
+        }
+
+        .name-main {
+            font-size: 32px;
+            font-weight: 500;
+            color: #ffffff;
+            letter-spacing: 0.1em;
+            line-height: 1.2;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .name-sub {
+            font-size: 11px;
+            color: var(--brand-red);
+            letter-spacing: 0.2em;
+            margin-top: 5px;
+            font-weight: 400;
+        }
+
+        .skills-container {
+            margin-bottom: 40px;
+        }
+
+        .skill-item {
+            font-size: 14px;
+            color: #d1d1d1;
+            letter-spacing: 0.05em;
+            margin-bottom: 8px;
+            font-weight: 400;
+        }
+
+        .contact-container {
+            margin-top: auto;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            width: 100%;
+        }
+
+        .contact-item {
+            font-size: 13px;
+            color: #a0a0a0;
+            letter-spacing: 0.05em;
+            line-height: 1.8;
+            font-family: 'Noto Sans JP', sans-serif; /* 数字は見やすく */
+        }
+        
+        .representative {
+            font-size: 11px;
+            color: var(--brand-gold);
+            letter-spacing: 0.1em;
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+
+        /* メニューバー */
+        .menu-bar {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+            z-index: 100;
+            background: rgba(10, 15, 30, 0.85); /* 紺色ベースに変更 */
+            backdrop-filter: blur(10px);
+            padding: 12px 20px;
+            border-radius: 50px;
+            border: 1px solid rgba(100, 149, 237, 0.3);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-bottom: env(safe-area-inset-bottom, 0px);
+        }
+
+        .menu-btn {
+            color: #ccc;
+            font-size: 20px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .menu-btn:active {
+            transform: scale(0.9);
+            background: rgba(255,255,255,0.1);
+        }
+        
+        /* モーダル */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 200;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s;
+            backdrop-filter: blur(8px);
+        }
+
+        .modal.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-content {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transform: scale(0.9);
+            transition: transform 0.3s;
+            max-width: 90%;
+            width: 340px; 
+            border: 1px solid #333;
+            color: #eee;
+        }
+
+        .hint-text {
+            position: fixed;
+            top: 100px;
+            width: 100%;
+            text-align: center;
+            color: rgba(255,255,255,0.3);
+            font-size: 14px;
+            pointer-events: none;
+            animation: pulse 3s infinite;
+            text-shadow: 0 0 10px rgba(0,0,0,0.8);
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.2; }
+            50% { opacity: 0.6; }
+            100% { opacity: 0.2; }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.inset-4{inset:1rem}.left-5{left:1.25rem}.top-5{top:1.25rem}.z-50{z-index:50}.mb-4{margin-bottom:1rem}.mr-2{margin-right:0.5rem}.mt-6{margin-top:1.5rem}.flex{display:flex}.hidden{display:none}.h-screen{height:100vh}.w-screen{width:100vw}.items-center{align-items:center}.justify-center{justify-content:center}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-gray-600{--tw-border-opacity:1;border-color:rgb(75 85 99 / var(--tw-border-opacity, 1))}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-4{padding:1rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-yellow-600{--tw-text-opacity:1;color:rgb(202 138 4 / var(--tw-text-opacity, 1))}.opacity-30{opacity:0.3}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-gray-800:hover{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}</style></head>
+<body class="h-screen w-screen flex items-center justify-center">
+
+    <div class="hint-text">
+        <i class="fas fa-moon mr-2"></i>夜が明けました。<br>カードを裏返してください。
+    </div>
+
+    <button id="sensor-btn" class="fixed top-5 left-5 text-gray-300 text-xs bg-gray-900 px-4 py-2 rounded-full hidden z-50 border border-gray-700 shadow-lg">
+        <i class="fas fa-mobile-alt mr-2"></i>モーション許可
+    </button>
+
+    <!-- カード全体 -->
+    <div id="card" class="card-container" style="transform: rotateX(-15.7931deg) rotateY(-4.26966deg); --pointer-x: 84.6817626953125px; --pointer-y: 509.46285820007324px; --bg-x: 41.46067415730337%; --bg-y: 18.413793103448274%;">
+        
+        <!-- 表面: ロゴサイド（デザイン面） -->
+        <div class="card-face card-front">
+            <div class="hologram"></div>
+            <div class="glare"></div>
+            
+            <!-- カードの模様装飾 -->
+            <div class="absolute inset-4 border border-gray-700 opacity-30 rounded-lg"></div>
+            
+            <!-- 満月（中央） -->
+            <div class="full-moon"></div>
+            
+            <!-- タイトルロゴ (月の下) -->
+            <div class="title-logo">
+                <h2>BizWolf Night</h2>
+            </div>
+            
+        </div>
+
+        <!-- 裏面: 情報サイド（テキストのみ・シンプル）- 紺色背景 -->
+        <div class="card-face card-back">
+            <div class="hologram"></div>
+            <div class="glare"></div>
+            <div class="card-frame"></div>
+            
+            <div class="card-content-inner">
+                
+                <!-- 名前エリア -->
+                <div class="role-header">
+                    <div class="role-label">REPRESENTATIVE OF "LOT"</div>
+                    <div class="name-main">秋山 潤樹</div>
+                    <div class="name-sub">JUNKI AKIYAMA</div>
+                </div>
+
+                <!-- スキルエリア（テキストのみ） -->
+                <div class="skills-container">
+                    <div class="skill-item">スマホ講師</div>
+                    <div class="skill-item">AIプランナー</div>
+                    <div class="skill-item">空間デザイナー</div>
+                </div>
+
+                <!-- 連絡先エリア（テキストのみ） -->
+                <div class="contact-container">
+                    <div class="representative">CONTACT INFORMATION</div>
+                    <div class="contact-item">080-7095-3872</div>
+                    <div class="contact-item">lot610.junki@gmail.com</div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 操作メニュー -->
+    <div class="menu-bar">
+        <button onclick="downloadSelf()" class="menu-btn" title="カードを保存">
+            <i class="fas fa-download"></i>
+        </button>
+        <button onclick="toggleFlip()" class="menu-btn" title="裏返す">
+            <i class="fas fa-sync-alt"></i>
+        </button>
+        <button onclick="showQRCode()" class="menu-btn" title="QRコード">
+            <i class="fas fa-qrcode"></i>
+        </button>
+        <button onclick="shareCard()" class="menu-btn" title="共有">
+            <i class="fas fa-share-nodes"></i>
+        </button>
+    </div>
+
+    <!-- QRコードモーダル -->
+    <div id="qr-modal" class="modal" onclick="closeModal(event, 'qr-modal')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <h3 class="text-lg font-bold mb-4 font-serif text-yellow-600">Scan The Card</h3>
+            <div id="qrcode" class="flex justify-center mb-4 bg-white p-4 rounded-lg" title="blob:https://4vnsymppp80ut3kgtef8rbnorcwmwqw0cpznj0yypsgqscec56-h839267052.scf.usercontent.goog/c3181c18-2938-4a14-a766-8387c8156242"><canvas width="180" height="180" style="display: none;"></canvas><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAQAElEQVR4AeydgXbbxg5Ec/v//5yXPXpLXNuAuSvJseigJ3t2NBwMQBBdtnLS/vfr16/fz1y/i792c9jGseZX8Fns2fX3Oax/BNvXPuYrXOkrfvr4+gqece/3Kta6RzRV7Ao/BvqPrn91B35GB46B/vN31697V9UK4Bfclr2tN29sTYXh5g31XsWe8RCeldb17uLK0zxEDRDYuayv+Kmprlc8RM7pMXbrjce1e5d9drFzHgNtsnF34Kod6IG+6pPrutMOpAMN8aqBHKdu70i/OiB8LIPgIbA1xhAa+xtbbx4iFm7Y11fiKj3c/ADbvMHA8Y9gEPiNSB+cyxgiFgIr9IAwr3NwA1R+49pcK5qpHTtw3N/4fO+C8IEcV97pQFfi5rsDr96BHuhXf0Jd31YHXmqgV15x1vhOIV5NZ7w9II+zhzHkentab7yigdwfgt/xsRbCAwJbYwyh8X0YQ66xj/VfjV9qoL/6Ztv/53egB/rnP+N/6g6/ZaCr1xHE68saYwjNypNy7MSOG9xc5is8tWO3BqIuOMeOHV5zmd/FEHnP/Ob1sTsPfPQYGi/rKx5yH8d+Bf6Wgf6KG2nP7sDoQA/06EKvH9OBdKD9GqnwSgcgXjvWQ847l/UVhtyn0k8e9uJcF0QsBJ7eY7e+wkN3tiD3P4vzdQgP12KNsTUQsdZAzltjH/Mr2LEVrnzSga7EzXcHXr0DPdCv/oS6vq0OHAMN8RqBidf2lYx+dVhvHiKfNRC89dZUvDVw87EWbhxg6fF7EuAtb5F9zBsDh5f5Fbzibx/r4ZY34wCHHfXBW/6N6IEPwJGjsoHQwB625zHQJht3B67agR7oqz65rjvtwH9+JT0Dp1n+kBCvEeeB4P/ITn9Brod1HnLtafI7BL7XlfBKX/H2hK+7L9jzhtBXtZt/Fu4T2hPR+PId6IG+/CN80g38EJutgYZ4jcA5rl4j7t2KxvpdbP8Zm3HjGsQ9WQPBD91ccM5DaCDw9Bg75Py4NheEBgLP62N3zRMPfq7JjX1yn+1Dly3HQF7LigYiFgI7tsKQ67cGujJvvjvwKh3ogX6VJ9F1PKUD/0Ec3fA5rjL6tWQNhJ/5XVz522dFM/UQdVVxcK6Zfu93e+5ie0HUYN6e5iH08BFXWvtBxFlvbL35ClsPub81lQ9EbKXvE7rqXvOX7EAP9Plja8WFOpD+YGWlfh/5cP4qgNBU/hAaCFzpd/lZ80rc1I4dnl8LhCfkeOTOFoR+5V4yjX2z649ylX/FQ9wT5Ng1QWjM9wntbjS+fAd6oC//CPsG3IFjoCGO8Oq1YB5yPeR8FetirDGuNOZ3sL0h6rUHBG99hR1rDOFjvsL2rzQr/PSptBB1QeAZN3YI3j6Q8yNmLggN5Niej2AI/2OgHzHs2O7Aq3TgsYF+lbvoOroD/+/AUwYa4sifr5yxQ/AQeFybC4KHc/z/uu/a4Oa/EjzrG7v1cPOAt7s1xiN+LoiYyY3deggNBLZmxMxV8XCLnbqxw40DHPYGA6d/uuRNQPFh5JvLksl9tltf4Sr+KQNdJW2+O/C3O9AD/bc73vm+tANbAw3568jHP5xrVu7InsYQ/hVf+U89hEelhdBA4Eo/vcduDUTsuDaXNRWe2rFXmoofMWNB5D/TDr014/NcKzxELgg8PcZuHwiNeeMRky1rIHy2Btomjf+tDlzlbnugr/Kkus6lDhy/fbRS+7ivNBBHvjVVLOR6x0JoILA9IecrH/PfgSHqhcCuxfdnHnK9NcZw01d+1hpXerj5AZa/+V8B+kLlY40xcHy74lgIvtKb7xPa3Wh8+Q70QF/+EfYNuAN3D7RfC8Y2X8GONd6NXdHvaFyLceUB+auxiq34yr/iz3wg6qq0EBrIsfPDczQr9VgDkdf1WHP3QNvw38Z996/UgR7oV3oaXcvDHUgHGuJoh8A+2p0ZQlPxcL/GeSH3cd4zbL8K2wMip/XWVDxErPUVhtBDYOsheAhsjeuZGEI7ubE77hE8vLL1iGcV6zwQ95UOdGXSfHfg1TvQA/3qT6jr2+rAMdA+witsZ4hjfkXv2Epf8ZDnguAhsHMZw02TcYDpEgPHDwBK0eaF6r5tU2nMw8fa4CNn38+wva0zbwyRCwJbYx/INZV+JfYYaIufhdunO/C3O9AD/bc73vm+tAPHf5cD4viHwM4Owfu1AMFDYGuMITSVP4SmijVvnzMM4W0t5LzzGO/GWm8M53mt38FVvfbY1UBerz0rDHksBA85XqmzT+iq881fsgM90Jd8bF101YHT3z4KcfxXJtWrACIWAtsHgl/xsQbOY53LsRNX1yG8ranw9Bu7NXDuM2LmcmyFITwhsPUQPNzw2XXAkh38QTvvZ+xA+s3QuJYtm/k6hE/F9wnt7jW+fAd6oC//CPsG3IHjWw6TKxji+IfAK7F+XVgPuU+lNw8Ra97YuTIM4ZFdf89V3pD7WA+5xjkg19jHevMZtnYXQ14L5Pyu/7P0fUI/q5Pt8xIdSP+l0H93V1Vas4vtuRJrPcSJAIGtOcNwHue6INdDzjvW+KyucR1yTwgeAo+YuSB4+Iinbuyuq8JDd++CyG9/+0FoIHClNw+5vk9od/grcHv+1Q70QP/Vdneyr+7A8S+F1XFeFQBx5ENg6yF4CGyNMZxrrHfN5u/Fj/hB1A45dl3OBaG3psKOXdFMvbVwf87p9363v6+Zr/CuvvLpE7rqTPOX7EAP9CUfWxdddSD9lsPilVfBrgb2Xnewp3f9ELFww76+glfuzz7WG1sDt1oA0yW2D3D8KNl8FgznWggN5NjekGvOahkelQZyT8j5yuc7T+hxf726A0/tQA/0U9vZZt/dgeNbDoijfaUoH/mwF2t/iNhdT4hYexrbc2JfN4ZzP8g103vslSfksdYbD6+5VnhrJp7xY4e9/NPjs334zmUdRC4IbM2MG7v5XQzh3yf0bvda/9Id6IF+6cfTxe124PiWYxz7c9kE4jif18cOOe9YYwi9eWMIzchx74Lwyfwr30wLmC7/e8gWAcvfQoy4qh4In6GbC3J+XvcO51rnd6x5CJ+Kh1zz+/fvo28QGghsz6oGayCP7RPa3Wt8+Q70QF/+EfYNuAOnA+1j3oHGEMe/+QqveDoWwh8CW1Nh+KiH4CDwigeE3vcBOV95VrEQPiux1tjT/HdgyO9jpUZrIPep7ul0oKvA5rsDr9iBHuhXfCpd090dOAYa8qMdct6vBWNXYt7YGuMVjfWQ12aN8fTPuHkt2ys95Pkh5+0z8didc3yeq+Ln9d298oOot9KYh1xvjTGEHgJb43uB0FR8FXsMtAMbdweu2oEe6Ks+ua477cAx0NUR7iiIVwE8B9v/Wbi6F7jV7Dxw4+Dtbo39IHTmrTeG0Fc8hMaeEDyc48zfnLHzmIf78gC2OX6wBG95i4A3Orh9tqaq0xq4xQG/joH+1X91B35AB3qgf8BD7FuIDqQDvXLMW1PhSHMPOo9xXojXDgS2i/UT+7ox5B7WVHh6f7ZXsZDntZdjzUPETt5aiOsQ2Brj6fF+t8YY7vd0jsrTGohc5tOBtmHj7sCVOtADfaWn1bWeduAYaIgj/DTqnQDOY/1acHjF72qsN878Ia/XWmPI9ZDzzg/nGueqsD2tgfA3b32GrTXOtIOD+/KM2GpBeFYa8xD6quZjoB3YuDtw1Q70QF/1yf2kup94L8cfkrUnxNFuvsLV8V/pV3iIGiCwYyF412AMoYEb9nX7GcNNCxx/2sJxA1tf4aGbq9JA5ILA1kPwENgaY7hpZu73O9yuw9vdHsaOh4gxb+zYCq/oKw1EDRC4T+iq281fsgM90Jd8bF101YG7BxrimIccV0lX+OpVY94YzmuYegjt5MZe1QWhh8AjZi7HQmggx9av4Jln7NaPz3OZnxgi/+TGPmPGPj6fLch9IOcrPwg95LiKrfhxD3PdPdCVefPdge/sQA/0d3b/PHcrNjtwOtDzKB+7vcfnnVXFwt5rB0Jvz3sxhB8Etl91nxB6a6rYiq9iIfwhsH0g5+05MYQWAttvasdufgVDeI74bNnH180/gk8H+hHzju0O/O0O9ED/7Y53vi/twPGfAlvJ4lcExOsFcmxPCI15e5qHXL+rqfztk2HHwV4tVWzFO781FbbeGM7rtH5i55nc+31F4xjYq8X+xrDn0ye0n0Ljy3fgugN9+db3DXxFB46B9jFfJYI4/q03rmKtgfCx3hrzxisa643hltdc5Qc3LWB5iSufMqC4ADz9D47CzfNZNRalv6GdC2754e3vi4HgIfAbo+KD/S05Btpk4+7AVTvQA33VJ9d1px1IB9rHOcSroOIhNGmWRRLCx7kcDuca6zNceZuvMER+e0PwELjSVPxKXsj97bmDIfwgsD0g561x7eaNIXxW9I41hvCBwOlAO7Bxd+C7O7CTvwd6p1utffkOHH9iBeLYhsArr4VKA+EDgd0VCL7yqXiIWHtaDx818JFz/MAQGgg8rs3lPJP7qn0l15kG4j4qbcX7vqwxhvCv9OYh9JWP+RXcJ7Q73PjyHeiBvvwj7BtwB7Z+LwecvyJsbly9Lqx5BNsfos7M01pfh4izpsIQevvsYvtDeELgez1X4py/0lcayGuE4CGwfYwh17geCI154z6h3Y3L4S74fQd6oN93pD9fugPHtxyP3IVfHcb2hPPXBeQayHn7G7uGDFsL4W1tpTFf6c0bO7bC1htXevMQ92J+YvtBaCHw1H62Q+jt6ZiKh4iFwCt6+1e4T+iqM81fsgM90Jd8bF101YHjW47dIx/idQE5rpKu8BCers3YPhD6iofQwA3bD24cYIsSA8dv9bQIgofA1hhDroGcd83G9nwGhsgPgSvvqpaKtw+c+1d6iNgfe0L75hv/Ox04Bhpiyqu/o8xX+JHWVZ4Qtdm/0luTYcdl199z1kPUYr7C9rJmhbdmF8OtTueEGweUdkD61nGAPc1DHgs571h7QujNW29szTHQFjTuDly1Az3QV31yXXfagfR7aIgjP436Q0JoILCPf+M/IccvCP1B/gGQ838upb8g9BDY4qqGqYGIsxaCn9qxWzM+n61Kbx4iFwS2NwQPga2xp/kM72iz+DMO8hod5xog9BVfxZrvE9rdaHzFDrypuQf6TTv6w9U7cHwP7RvxkW8M8Vqo9HCuseeuT6WvPK2fGPIaYY+ffu932PNx7bvYuSHyTh9fN4bQmp9xYzdvDBELgUfMzoKItf8Khjy2T+iV7rXmMh3ogb7Mo+pCVzpwfMvhV8VKoDUQx799IHjrH8GQe8IeP2twvSt4xn222weiroqvvCBi4RxnPhBx2fXPONdb6VY0EDVAYMcaV7nMWw/h2Se0u/TT8D94Pz3Q/+BD/8m3fHzLAXFs+4Yh562pjn9rKrwSa82KjzWOzTCc35/9IPQQ2Bpj51zhK82KT6bJuJHDvDHk92SN8fCaCyIWAltvDKGZHmOHnHfs0M1lPt5chwAABPtJREFUvk/o2ZXef0QHeqB/xGPsm5gdOAbax/a8+H6vNBCviBUNhB4CO1/lYw1ELOTY+okhtJNb3V2XMZx7Qq6Bcx5Cs5IXbvrV+5o6e09u7HDzg7f7uHa2IGKsrXJZYwy5jzXHQJv8B3Df4g/tQA/0D32w/+ptHT9YgfPjHELj14XxSiOtN3YsRC7zlX5FAzfPygNu1+Htbm94ew1un3c11hvDzQ/e/u8bdjXzHiH87GEM55rpN3bHVnjosgWRC3JsT3uYhzy2T2h3qfHlO9ADfflH2DfgDpwOtI98Y5tAfvxbb1zFmrcewr/SWG+N8dSYW8EQ+afHZ7s9rTNvbI3xigaiNusnrvwgj4Ocn3737HDu6TqNq3yV5uNAVw7Ndwcu0IEe6As8pC5xvQPH7+WoQiBeF5Dj6viH0Nsfcn5FAxEL59ieZ7i6D8fB/TntD+FT+ZtfwRCecMNVnGsxrvTP4qtccKsX6t01QOjs2Se0u9T48h3ogb78I+wbcAeOH6z42IY4zi2uMITePsYQGvtYs4IdW2H7QOSFj3jFo9KYd05j+JgT6h+a2NMYwse8c5k/w8Cvuaxd8bNmeozdPsbW7/KONbaPcZ/Q7kbjy3egB/ryj7BvwB04vuUYr4y5LKiOefPG02Ps9jHe1Vex9rHG+ExTXR/1z2U/Y8dO7dgrjfXWGK9oRo5sZT7WVd7W2GOFrzztU+HK33prjK0x7hPa3Wh8+Q70QF/+EfYNuAOnA+1jvnq9rGgca72LMW9sTYXtb82Zj68HfvstxK63fVbwTr1DW9Uzrn22XEvlsaJxDuvNG1tjbI2xNVWd5q0/HWgnatwdePUO9EC/+hPq+rY6kP5gxce5ceVcafwqcKz1xpWm8rHeuNI7V4btYVz5WWOceb/nrK/8zTvesRWesbtxlZ/5RzwdW2HnMrZ+3t/YzfcJ7Y41vnwHeqAv/wj7BtyB9Acr4xiv1hlv80ew8/iVYr7C1p/VYI9KW/lVvH1W/K23p7E1laf1EztucmO3x/g8l/WPYPtXPruaFX2f0FW3m79kB3qgL/nYuuiqA8dAz1fOPXtlXvF+dRiv6Ffqq3wmv5vTeuc3P73f79a/vzY/Vxr7G1f66efdceaNK80ub88VvHIflca86zwGeqWA1nQHXr0DPdCv/oS+r75LZk4H2kd4hXfv1j5+XdjHfIXtU2F7nmHnOdOO685ZxVpT4eF1tuxvbM8zj0euO+eKj/XGjnXtFa705iucDnQlbr478Ood6IF+9SfU9W114EsH2q8d46pCv4KsMV/5mF/R2z/D9qtwFvcZV/m43hXsHPY0n2F7+/qKx0pspXGuFbxST+XzpQNdJW2+O/BVHeiBvqezHfOyHfiWga5eTX7VVBp3clfv2ImrPOYrPD3G7lrG57nM22deH7s1xuPaXBVvzwxXcc/inXPWurpXNVTx1juv+W8Z6Krg5rsDj3agB/rRDnb8S3UgHWgf4RXevYvqFWGfXY1jjV2z+R286+Haqzy7ntav+DvvjHXc5MZu3tge5o2tMR6+c1k/ubFbbzyuzVXFmnescTrQFjTuDlypA88e6Cvde9f6AztwDLSP81280pf5Ohn7it41VPpKYz7D9hv1zGXecfP6+31XY39j+1T4fe7ssz3PsOOtdX7zFa58Kr7yMb8b65qPgbZh4+7AVTvQA33VJ9d1px34HwAAAP//CBHFngAAAAZJREFUAwAxcbSo82K2qwAAAABJRU5ErkJggg==" style="display: block;"></div>
+            <p class="text-xs text-gray-400">カメラで読み取り、コンタクトを開始してください</p>
+            <button onclick="document.getElementById('qr-modal').classList.remove('active')" class="mt-6 px-6 py-2 border border-gray-600 text-gray-300 rounded hover:bg-gray-800 transition text-sm">CLOSE</button>
+        </div>
+    </div>
+
+    <script>
+        const card = document.getElementById('card');
+        const container = document.body;
+        const sensorBtn = document.getElementById('sensor-btn');
+        let isFlipped = false;
+        let bounds;
+
+        // --- Card Interaction & Utilities ---
+        
+        function downloadSelf() {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'werewolf_card.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function rotateCard(e) {
+            if (document.querySelector('.modal.active')) return;
+
+            if (!bounds) bounds = card.getBoundingClientRect();
+            
+            let clientX, clientY;
+            if (e.type.includes('touch')) {
+                clientX = e.touches[0].clientX;
+                clientY = e.touches[0].clientY;
+            } else {
+                clientX = e.clientX;
+                clientY = e.clientY;
+            }
+
+            const centerX = window.innerWidth / 2;
+            const centerY = window.innerHeight / 2;
+            const mouseX = clientX - centerX;
+            const mouseY = clientY - centerY;
+            
+            const rotateX = (mouseY / centerY) * -20; 
+            const rotateY = (mouseX / centerX) * 20;
+
+            applyTransform(rotateX, rotateY, clientX, clientY);
+        }
+
+        function handleOrientation(event) {
+            if (document.querySelector('.modal.active')) return;
+
+            const beta = event.beta;
+            const gamma = event.gamma;
+            const rotateX = Math.max(-25, Math.min(25, beta - 45)) * -1;
+            const rotateY = Math.max(-25, Math.min(25, gamma));
+            const clientX = (window.innerWidth / 2) + (gamma * 5);
+            const clientY = (window.innerHeight / 2) + ((beta - 45) * 5);
+            applyTransform(rotateX, rotateY, clientX, clientY);
+        }
+
+        function applyTransform(rotateX, rotateY, lightX, lightY) {
+            const currentRotateY = isFlipped ? rotateY + 180 : rotateY;
+            card.style.transform = `rotateX(${rotateX}deg) rotateY(${currentRotateY}deg)`;
+            const cardRect = card.getBoundingClientRect();
+            const x = lightX - cardRect.left;
+            const y = lightY - cardRect.top;
+            card.style.setProperty('--pointer-x', `${x}px`);
+            card.style.setProperty('--pointer-y', `${y}px`);
+            const bgX = 50 + (rotateY * 2) + '%';
+            const bgY = 50 + (rotateX * 2) + '%';
+            card.style.setProperty('--bg-x', bgX);
+            card.style.setProperty('--bg-y', bgY);
+        }
+
+        document.addEventListener('mousemove', rotateCard);
+        document.addEventListener('touchmove', rotateCard);
+        
+        function toggleFlip() {
+            isFlipped = !isFlipped;
+            card.style.transition = 'transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            if(isFlipped) {
+                card.style.transform = `rotateX(0deg) rotateY(180deg)`;
+            } else {
+                card.style.transform = `rotateX(0deg) rotateY(0deg)`;
+            }
+            setTimeout(() => {
+                card.style.transition = 'transform 0.1s ease-out';
+            }, 600);
+        }
+        card.addEventListener('click', toggleFlip);
+
+        if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') {
+            sensorBtn.classList.remove('hidden');
+            sensorBtn.addEventListener('click', () => {
+                DeviceOrientationEvent.requestPermission()
+                    .then(response => {
+                        if (response === 'granted') {
+                            window.addEventListener('deviceorientation', handleOrientation);
+                            sensorBtn.classList.add('hidden');
+                        } else {
+                            alert('センサーの使用が拒否されました');
+                        }
+                    })
+                    .catch(console.error);
+            });
+        } else {
+            window.addEventListener('deviceorientation', handleOrientation);
+        }
+
+        const qrContainer = document.getElementById('qrcode');
+        let qrcodeObj = new QRCode(qrContainer, {
+            text: window.location.href,
+            width: 180,
+            height: 180,
+            colorDark : "#000000",
+            colorLight : "#ffffff",
+            correctLevel : QRCode.CorrectLevel.H
+        });
+
+        function showQRCode() {
+            qrcodeObj.clear();
+            qrcodeObj.makeCode(window.location.href);
+            document.getElementById('qr-modal').classList.add('active');
+        }
+
+        function closeModal(e, modalId) {
+            document.getElementById(modalId).classList.remove('active');
+        }
+
+        async function shareCard() {
+            const shareData = {
+                title: '秋山 潤樹 - Werewolf Card',
+                text: 'スマホ講師・AIプランナー 秋山潤樹の役職カードです。',
+                url: window.location.href
+            };
+            if (navigator.share) {
+                try {
+                    await navigator.share(shareData);
+                } catch (err) {
+                    console.log('Share canceled');
+                }
+            } else {
+                copyToClipboard();
+            }
+        }
+
+        function copyToClipboard() {
+            const el = document.createElement('textarea');
+            el.value = window.location.href;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            alert('URLをクリップボードにコピーしました');
+        }
+
+        window.addEventListener('resize', () => {
+            bounds = card.getBoundingClientRect();
+        });
+    </script>
+
+</body></html>
